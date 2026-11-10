@@ -118,7 +118,7 @@ LICENSE
 THIRD_PARTY_NOTICES.md
 ```
 
-Plugin version: **0.3.4**. Archify: **3.2.0** (`v3.2.0`, commit `208acba8d412335185b2056fedf54b3405df43fb`). The verified subtree tree and archive SHA-256 are recorded in `bundled-sources.json`. Coach baseline: commit `63e0587c2be1415566a8135863f099210a2ae205`, with plugin-local diagram handoff, MIT license, and the reviewed Day-plan/cadence additions recorded there. The standalone [coach repository](https://github.com/Xuermosi/source-code-learning-coach) remains available as the lightweight single-skill edition.
+Plugin version: **0.3.5**. Archify: **3.2.0** (`v3.2.0`, commit `208acba8d412335185b2056fedf54b3405df43fb`). The verified subtree tree and archive SHA-256 are recorded in `bundled-sources.json`. Coach baseline: commit `9d236cec8a9a108ebbce76286b9130bc333eb252`, with plugin-local diagram handoff, MIT license, reviewed Day-plan/cadence additions, and the source-order call-chain presentation rules recorded there. The standalone [coach repository](https://github.com/Xuermosi/source-code-learning-coach) remains available as the lightweight single-skill edition.
 
 ## Verify
 

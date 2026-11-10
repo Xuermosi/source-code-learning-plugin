@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "pluginVersion": "0.3.4",
+  "pluginVersion": "0.3.5",
   "sources": [
     {
       "name": "source-code-learning-coach",
       "repository": "https://github.com/Xuermosi/source-code-learning-coach",
-      "commit": "63e0587c2be1415566a8135863f099210a2ae205",
+      "commit": "9d236cec8a9a108ebbce76286b9130bc333eb252",
       "directory": "skills/source-code-learning-coach",
       "license": "MIT",
       "modifications": [
@@ -15,6 +15,7 @@
         "Added a confirmed Day learning-unit template and initialization for every multi-Day route.",
         "Added the daily plan-to-call-chain-to-small-source-segment teaching cadence and deferred assessment until a closed flow.",
         "Added a role-annotated execution call-chain tree at the start of every new flow, gated source close-reading on explicit learner request, acceptance-based oral questions, and consented archiving into per-Day oral-answer archives.",
+        "Refined call-chain presentation: one source-entry link, source-order `scss` tree rendering, and node-local role, caller/callee, and input/output or state annotations.",
         "Replaced the progress-range stage model with learner-named learning chains: schema v2, `begin-chain` lifecycle, Day-level sources and Day-level files, and per-chain `NN-链名/产物/` diagram ownership.",
         "Removed the generated source-directory layer: no `add-source`, `源码导读.md`, `.learning-source.json`, or `sources` registry; schema v3; chain `链说明.md` records the source entry points; artifacts have `chain` and `day-overview` owners only."
       ],
@@ -32,7 +33,7 @@
         "references/diagram-handoff.md": "28bd56669cde5fe3a122af0be395e7a6418b183dfe037e3adbdec17c4995bfc9",
         "references/workspace-contract.md": "4252b0a4fc618929a4e515cb04ae8b765e86567ed5b568c0cf4a44e496f9eeee",
         "scripts/manage_learning_workspace.py": "edeb2db94b526b75cf2601ef779a187a57fa4cc9766bca394c86e3e76c64dedd",
-        "SKILL.md": "fd256c544b2e3ac2513a8015e037fafd511474a3243ccc848dad365716c64cdc",
+        "SKILL.md": "c724aa09d406f4895b9a9f9b5af752f0d6ef923ebbfed402be3b12ffd0336d00",
         "tests/test_manage_learning_workspace.py": "c38571bf1b8f93f73aba273a003bfa8e6444e8c8dc79f8c2d2e7a5c76d5f94d3"
       }
     },
